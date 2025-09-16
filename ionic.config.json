@@ -1,0 +1,7 @@
+{
+  "name": "RoomQu",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
