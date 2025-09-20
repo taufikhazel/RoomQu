@@ -1,0 +1,170 @@
+.options {
+  --background: #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  height: 100%;
+  padding: 0;
+}
+
+.options .container {
+  width: 100%;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.landing-logo {
+  width: 100px;
+  margin-top: 10%;
+  display: block;
+}
+
+.options p {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: white;
+}
+
+.custom-button {
+  width: 60vw;
+  min-width: 20vw;
+  max-width: 80vw;
+  height: 52px;
+  background-color: #d9d9d9;
+  color: #4c6ef5;
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  margin: 8px auto;
+  cursor: pointer;
+  border: 1px solid #4c6ef5;
+  transition: background 0.2s;
+}
+
+.custom-button:hover {
+  background-color: #ccc;
+}
+
+.form {
+  width: 80%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+
+.form-box {
+  width: 80%;
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #1a1a1a;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.form-box .form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-box .custom-button {
+  width: 90%;
+  height: 40px;
+  background-color: #d9d9d9;
+  color: #4c6ef5;
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  cursor: pointer;
+  border: 1px solid #4c6ef5;
+  transition: background 0.2s;
+}
+
+.form-box .custom-button:hover {
+  background-color: #ccc;
+}
+
+.custom-input {
+  width: 90%;
+  min-height: 48px;
+  background-color: #222;
+  color: white;
+  border-radius: 20px;
+  border: 1px solid #4c6ef5;
+  padding: 0 15px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  font-size: 1rem;
+  cursor: text;
+  position: relative;
+}
+
+.custom-input:empty::before {
+  content: attr(data-placeholder);
+  color: #888;
+  pointer-events: none;
+}
+
+.custom-input:focus {
+  outline: none;
+  border-color: #74c0fc;
+}
+
+.custom-input-wrapper {
+  width: 100%;
+  margin: 0 auto;
+  position: relative;
+}
+
+.custom-input {
+  width: 100%;
+  min-height: 48px;
+  background-color: #222;
+  color: white;
+  border-radius: 20px;
+  border: 1px solid #4c6ef5;
+  padding: 0 45px 0 15px; /* space untuk icon di kanan */
+  display: flex;
+  align-items: center;
+  font-size: 1rem;
+  cursor: text;
+}
+
+.custom-input:empty::before {
+  content: attr(data-placeholder);
+  color: #888;
+  pointer-events: none;
+}
+
+.custom-input:focus {
+  outline: none;
+  border-color: #74c0fc;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.3rem;
+  color: #4c6ef5;
+  cursor: pointer;
+}
+

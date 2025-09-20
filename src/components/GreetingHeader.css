@@ -1,0 +1,26 @@
+.greeting-header {
+  text-align: center;
+  padding: 20px;
+  border-bottom-left-radius: 50%;
+  border-bottom-right-radius: 50% ;
+  color: white;
+  background: linear-gradient(to bottom, #4a4aff, #00008b);
+}
+
+.greeting-header .date {
+  font-size: 1.1rem;
+}
+
+.greeting-header .time {
+  margin: 5px 0;
+  font-size: 2rem;
+}
+
+.greeting-header .greeting {
+  font-size: 1.2rem;
+  margin-bottom: 5px;
+}
+
+.greeting-header .name {
+  font-size: 1.5rem;
+}

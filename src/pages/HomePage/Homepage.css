@@ -1,0 +1,68 @@
+.dashboard-content {
+  --background: black;
+  padding: 10px;
+  min-height: auto;
+  color: white;
+}
+
+
+.custom-footer-toolbar,
+.custom-footer-toolbar * {
+  color: white !important;
+}
+
+ion-modal,
+ion-modal * {
+  color: white !important;
+}
+
+
+.dashboard-content .status-card {
+  margin-bottom: 10px;
+}
+
+.footer-toolbar {
+  background: blue;
+  padding: 3%;
+  display: flex;
+  justify-content: center; /* center horizontal */
+  align-items: center;     /* center vertical */
+}
+
+.footer-toolbar ion-buttons {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 2.5rem; /* jarak antar item, setara dengan "gap rata 5" */
+}
+
+.footer-toolbar ion-button {
+  color: white;
+}
+
+.footer-toolbar ion-icon {
+  font-size: 30px;
+  color: black; /* biar kontras dengan background hitam */
+}
+
+.scroll-box {
+  max-height: 250px;
+  overflow-x: hidden; /* scroll ke samping */
+  overflow-y: auto;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 10px;
+  background: #1e1e1e;
+  display: flex;
+  height: 280px;
+  max-height: 280px;
+  align-items: center;
+  flex-direction: column;
+  width: 250px;
+  gap: 5px; /* jarak antar button */
+}
+
+.scroll-box ion-button {
+  flex-shrink: 0; /* biar ga mengecil kalau banyak tombol */
+}

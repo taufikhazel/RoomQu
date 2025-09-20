@@ -1,0 +1,71 @@
+.status-card {
+  border-radius: 10px;
+  padding: 5%;
+  margin: 10px auto;
+  background-color: #111;
+  border-top: 0;
+  border-left: 2px solid;
+  border-right: 2px solid;
+  border-bottom: 7px solid;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: 80%;
+  max-height: 250px;
+}
+
+.status-card + .status-card {
+  margin-top: 20px;
+}
+
+.status-title {
+  font-weight: bold;
+  font-size: 1.1rem;
+  text-align: center;
+}
+
+.status-sub-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.status-sub {
+  font-size: 0.95rem;
+}
+
+.status-sub.used {
+  color: red;
+}
+
+.status-sub.available {
+  color: yellow;
+}
+
+/* tombol default */
+.custom-status-button {
+  background: #fff;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 10px;
+  transition: all 0.2s ease;
+}
+
+.absensi-button {
+  width: 70%;         /* biar ngikut isi */
+  min-width: 120px;    
+  display: block;
+  text-align: center;
+  margin: 25px auto; /* center */
+}
+
+.custom-status-button:active {
+  border-bottom-width: 3px; /* efek ditekan */
+  transform: translateY(2px);
+}
+
